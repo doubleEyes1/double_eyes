@@ -1,2 +1,2 @@
-# double_eyes
-My first README
+Daniel Oyekola works at the meeting point of physiotherapy and data science, driven by a commitment to a world where people living with disabilities are fully included in health, education and everyday life. His physiotherapy foundation keeps his work grounded in real human experiences, while data science gives him tools to explore problems, uncover patterns and support evidence-informed solutions. Whatever the project, his goal is to open doors instead of building barriers.
+Have a data science project or an idea for collaboration? Reach out to him.
